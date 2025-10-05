@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azam Computer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gradient-to-r from-gray-100 via-white to-gray-100">
+
+    <!-- Navbar -->
+    <nav class="backdrop-blur-lg bg-white/70 border-b border-gray-200 shadow-sm fixed w-full z-50 ">
+        <div class="max-w-7xl mx-auto px-6 sm:px-6 lg:px-20">
+            <div class="flex justify-between h-20 items-center">
+
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center text-xl cursor-pointer font-bold text-indigo-600">
+                    <span class="tracking-wide p-2 rounded-lg bg-indigo-600 text-white shadow-md">AR</span>
+                    <span class="ml-2 text-gray-800">Computer</span>
+                </div>
+
+                <!-- Search (hidden on mobile) -->
+                <div class="flex items-center justify-center flex-1 mx-6">
+                    <input type="text" placeholder="Search..."
+                        class="w-full max-w-96 px-4 py-2 rounded-md border border-gray-300 focus:ring-1 focus:ring-indigo-500 focus:outline-none shadow-sm transition">
+                </div>
+
+                <!-- Links -->
+                <div class="hidden md:flex space-x-8 [&_a:hover]:border-b-2 [&_a:hover]:border-indigo-600  ">
+                    <a href="#" class="text-gray-700 hover:text-indigo-600 font-medium transition">Home</a>
+                    <a href="#" class="text-gray-700 hover:text-indigo-600 font-medium transition">About</a>
+                    <a href="#" class="text-gray-700 hover:text-indigo-600 font-medium transition">Services</a>
+                    <a href="#" class="text-gray-700 hover:text-indigo-600 font-medium transition">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-700 hover:text-indigo-600 focus:outline-none">
+                        <!-- Hamburger Icon -->
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Mobile Menu (hidden by default) -->
+        <div id="mobile-menu"
+            class="hidden md:hidden py-10 px-4 pb-4 space-y-2 bg-white/90 shadow-md backdrop-blur-lg w-[300px] h-[300px] rounded-bl-2xl absolute right-0">
+
+            <div class="flex-shrink-0 flex items-center text-xl font-bold text-indigo-600">
+                <span class="tracking-wide p-2 rounded-lg bg-indigo-600 text-white shadow-md">AR</span>
+                <span class="ml-2 text-gray-800">Computer</span>
+            </div>
+
+            <a href="#"
+                class="block text-gray-700 hover:text-indigo-600 hover:bg-indigo-200  hover:pl-4 rounded-sm p-2 font-medium transition">Home</a>
+            <a href="#"
+                class="block text-gray-700 hover:text-indigo-600 hover:bg-indigo-200  hover:pl-4 rounded-sm p-2 font-medium transition">About</a>
+            <a href="#"
+                class="block text-gray-700 hover:text-indigo-600 hover:bg-indigo-200  hover:pl-4 rounded-sm p-2 font-medium transition">Services</a>
+            <a href="#"
+                class="block text-gray-700 hover:text-indigo-600 hover:bg-indigo-200  hover:pl-4 rounded-sm p-2 font-medium transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+        class="relative pt-28 pb-20 mx-auto px-4 sm:px-6 lg:px-20 bg-gradient-to-r from-indigo-50 via-white to-indigo-50">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+
+            <!-- Left: Text -->
+            <div class="md:w-1/2 text-center md:text-left mt-20">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6">
+                    Welcome to <span class="text-indigo-600">Azam Computer</span>
+                </h1>
+                <p class="text-gray-600 text-lg md:text-xl mb-8">
+                    We provide premium computer solutions, repairs, IT support, and mobile services including repairing & sealing.  
+                    <span class="block mt-2 text-gray-500">
+                      हम प्रीमियम कंप्यूटर समाधान, मरम्मत, आईटी सपोर्ट और मोबाइल सेवाएं प्रदान करते हैं, जिसमें मोबाइल रिपेयरिंग और सीलिंग शामिल हैं।
+                    </span>
+                  </p>
+                  
+                <div class="flex justify-center md:justify-start [&_a]:text-sm [&_a]:font-semibold gap-4">
+                    <a href="#services"
+                        class="px-6 py-3 bg-indigo-600 text-white rounded-md shadow-md hover:bg-indigo-700 transition">Explore
+                        Services</a>
+                    <a href="#contact"
+                        class="px-6 py-3 bg-white border border-gray-300 text-gray-800 rounded-md shadow-md hover:bg-gray-100 transition">Contact
+                        Us</a>
+                </div>
+            </div>
+
+            <!-- Right: Image  -->
+            <div class="md:w-1/2">
+                <img src="https://plus.unsplash.com/premium_photo-1689568126014-06fea9d5d341?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Computer" class="rounded-2xl shadow-lg">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Social Handles Section -->
+    <section class="max-w-6xl mx-auto px-6 py-16 ">
+        <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Social Handles</h2>
+        <div class="flex flex-wrap justify-center gap-4">
+
+            <!-- WhatsApp -->
+            <a href="#whatsapp"
+                class="flex items-center gap-2 px-6 py-3 bg-green-500 text-white rounded-md shadow-md hover:bg-green-600 transition">
+                <i class="fab fa-whatsapp text-xl"></i> Whatsapp
+            </a>
+
+            <!-- Telegram -->
+            <a href="#telegram"
+                class="flex items-center gap-2 px-6 py-3 bg-blue-400 text-white rounded-md shadow-md hover:bg-blue-500 transition">
+                <i class="fab fa-telegram-plane text-xl"></i> Telegram
+            </a>
+
+            <!-- YouTube -->
+            <a href="#youtube"
+                class="flex items-center gap-2 px-6 py-3 bg-red-600 text-white rounded-md shadow-md hover:bg-red-700 transition">
+                <i class="fab fa-youtube text-xl"></i> Youtube
+            </a>
+
+            <!-- Instagram -->
+            <a href="#instagram"
+                class="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-pink-500 via-red-500 to-yellow-400 text-white rounded-md shadow-md hover:opacity-90 transition">
+                <i class="fab fa-instagram text-xl"></i> Instagram
+            </a>
+
+            <!-- Facebook -->
+            <a href="#facebook"
+                class="flex items-center gap-2 px-6 py-3 bg-blue-700 text-white rounded-md shadow-md hover:bg-blue-800 transition">
+                <i class="fab fa-facebook-f text-xl"></i> Facebook
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Important Links / Registration Section -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Important CSC & Bihar Registrations 2025</h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <a href="#csc-id"
+                class="block p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-102 transition transform">
+                <h3 class="font-semibold text-indigo-600 mb-2">CSC ID Registration 2025</h3>
+                <p class="text-gray-600">ऑनलाइन आवेदन करे</p>
+            </a>
+
+            <a href="#caste-income"
+                class="block p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-102 transition transform">
+                <h3 class="font-semibold text-indigo-600 mb-2">जाति, निवास, आय</h3>
+                <p class="text-gray-600">यहाँ से Apply & Download करे</p>
+            </a>
+
+            <a href="#ration-card"
+                class="block p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-102 transition transform">
+                <h3 class="font-semibold text-indigo-600 mb-2">बिहार राशन कार्ड 2025</h3>
+                <p class="text-gray-600">ऑनलाइन अप्लाई ऐसे करें</p>
+            </a>
+
+            <a href="#scholarship"
+                class="block p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-102 transition transform">
+                <h3 class="font-semibold text-indigo-600 mb-2">Bihar Post Matric Scholarship 2025</h3>
+                <p class="text-gray-600">Apply Now</p>
+            </a>
+
+            <a href="#voter-enumeration"
+                class="block p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-102 transition transform">
+                <h3 class="font-semibold text-indigo-600 mb-2">Voter Enumeration 2025</h3>
+                <p class="text-gray-600">Online Apply</p>
+            </a>
+
+            <a href="#pm-internship"
+                class="block p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-102 transition transform">
+                <h3 class="font-semibold text-indigo-600 mb-2">PM इंटर्नशिप पोर्टल 2024</h3>
+                <p class="text-gray-600">ऑनलाइन रजिस्ट्रेशन लिंक</p>
+            </a>
+
+            <a href="#university-registration"
+                class="block p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-102 transition transform">
+                <h3 class="font-semibold text-indigo-600 mb-2">बिहार के सभी यूनिवर्सिटी</h3>
+                <p class="text-gray-600">यहाँ से करे आवेदन</p>
+            </a>
+
+            <a href="#bihar-scholarship"
+                class="block p-6 bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-102 transition transform">
+                <h3 class="font-semibold text-indigo-600 mb-2">Bihar Board 10th Pass Scholarship 2024</h3>
+                <p class="text-gray-600">Apply Now</p>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Latest Updates & Jobs Section -->
+    <section class="max-w-7xl mx-auto px-6 py-16 sm:px-6 lg:px-20">
+    <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Latest Updates & Jobs</h2>
+
+    <!-- Row 1: Latest Updates -->
+    <div class="grid md:grid-cols-2 gap-6 mb-8">
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition transform">
+        <h3 class="font-semibold text-indigo-600 text-xl mb-4">Latest Updates</h3>
+        <ul class="list-disc list-inside text-gray-600 space-y-2 pl-4">
+            <li>Bihar Jeevika Member List Kaise Dekhe - बिहार जीविका मेम्बर लिस्ट ऑनलाइन?</li>
+            <li>Bihar Post Matric Scholarship 2025-26 Apply Online - Eligibility, Documents, Last Date, Benefits</li>
+            <li>Bihar Mahila Rojgar Yojana 2nd Installment 2025 Released</li>
+            <li>Bihar STET Admit Card 2025 (Soon) - How to Check & Download</li>
+            <li>CSIR UGC NET December 2025 Apply Online</li>
+        </ul>
+        <a href="#updates" class="mt-4 inline-block px-6 py-2 bg-indigo-600 text-white rounded-md shadow-md hover:bg-indigo-700 transition">View More</a>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition transform">
+        <h3 class="font-semibold text-indigo-600 text-xl mb-4">Latest Jobs</h3>
+        <ul class="list-disc list-inside text-gray-600 space-y-2 pl-4">
+            <li>BSSC CGL 4 Vacancy 2025 Online Apply for 1481 Posts</li>
+            <li>BSSC Office Attendant Vacancy 2025 Online Apply for 3727 Posts</li>
+            <li>RRC NWR Apprentice Vacancy 2025 Online Apply for 2162 Posts</li>
+            <li>SSC CPO Vacancy 2025 Online Apply for 3037 Posts</li>
+            <li>UPSC Engineering Services 2026 Online Apply</li>
+        </ul>
+        <a href="#jobs" class="mt-4 inline-block px-6 py-2 bg-indigo-600 text-white rounded-md shadow-md hover:bg-indigo-700 transition">View More</a>
+        </div>
+    </div>
+
+    <!-- Row 2: Sarkari Yojana -->
+    <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition transform">
+        <h3 class="font-semibold text-indigo-600 text-xl mb-4">Sarkari Yojana</h3>
+        <ul class="list-disc list-inside text-gray-600 space-y-2 pl-4">
+        <li>Labour Card New Portal 2025 - Apply Online</li>
+        <li>Bihar Jeevika Member List Check 2025</li>
+        <li>Bihar Free Electric Cycle Yojana 2025 Online Apply</li>
+        <li>Bihar Mahila Rojgar Yojana 2nd Installment 2025 Release</li>
+        <li>Bihar Graduation Berojgari Bhatta 2025 Online Apply</li>
+        <li>Aadhar NPCI Link Online Process 2025</li>
+        </ul>
+        <a href="#sarkari" class="mt-4 inline-block px-6 py-2 bg-indigo-600 text-white rounded-md shadow-md hover:bg-indigo-700 transition">View More</a>
+    </div>
+    </section>
+  
+    <!-- Admit Card, Results & Admission Section -->
+    <section class="max-w-7xl mx-auto px-6 py-16 sm:px-6 lg:px-20">
+    <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Admit Cards, Results & Admission</h2>
+
+    <!-- Row 1: Admit Cards & Results -->
+    <div class="grid md:grid-cols-2 gap-6 mb-8">
+
+        <!-- Admit Cards Card -->
+        <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition transform">
+        <h3 class="font-semibold text-indigo-600 text-xl mb-4">Admit Cards</h3>
+        <ul class="list-disc list-inside text-gray-600 space-y-2 pl-4">
+            <li>Bihar STET Admit Card 2025 (Soon) - How to Check & Download</li>
+            <li>LIC AAO Admit Card 2025 - How to Download</li>
+            <li>Bihar Police Constable Result 2025 Out - PET & PST Exam Date</li>
+            <li>IBPS Clerk Prelims Admit Card 2025 - How to Download</li>
+            <li>SBI Clerk Pre Admit Card 2025 - How to Check & Download</li>
+            <li>RRB Group D Admit Card 2025 (Soon)</li>
+        </ul>
+        <a href="#admitcards" class="mt-4 inline-block px-6 py-2 bg-indigo-600 text-white rounded-md shadow-md hover:bg-indigo-700 transition">View More</a>
+        </div>
+
+        <!-- Results Card -->
+        <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition transform">
+        <h3 class="font-semibold text-indigo-600 text-xl mb-4">Results</h3>
+        <ul class="list-disc list-inside text-gray-600 space-y-2 pl-4">
+            <li>LNMU UG 3rd Semester Result 2025 - How to Check & Download</li>
+            <li>Bihar Police Constable Result 2025 - PET & PST Exam Date</li>
+            <li>RRB NTPC Graduate Level Result 2025 - Check & Download</li>
+            <li>BPSC 71st Answer Key 2025 - How to Download</li>
+            <li>Bihar B.Ed Counseling 2025 - Online Registration Process</li>
+            <li>Bihar Board 11th Merit List 2025 - How to Check & Download</li>
+        </ul>
+        <a href="#results" class="mt-4 inline-block px-6 py-2 bg-indigo-600 text-white rounded-md shadow-md hover:bg-indigo-700 transition">View More</a>
+        </div>
+
+    </div>
+
+    <!-- Row 2: Admission -->
+    <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition transform">
+        <h3 class="font-semibold text-indigo-600 text-xl mb-4">Admission</h3>
+        <ul class="list-disc list-inside text-gray-600 space-y-2 pl-4">
+        <li>Purnea University PG Admission 2025-27 Online Apply</li>
+        <li>Bihar Board Matric Inter Exam Form 2025 - Apply Online</li>
+        <li>Bihar Board 11th Spot Admission 2025 Online Apply</li>
+        <li>Haryana DElEd Admission 2025 Online Apply</li>
+        <li>Bihar B.Ed Counseling 2025 - Online Registration Process</li>
+        <li>LNMU PG Admission 2025-27 Online Apply for MA/MSc/MCom</li>
+        <li>Bihar ITI Mop Up Counselling 2025 - Online Apply</li>
+        </ul>
+        <a href="#admission" class="mt-4 inline-block px-6 py-2 bg-indigo-600 text-white rounded-md shadow-md hover:bg-indigo-700 transition">View More</a>
+    </div>
+    </section>
+  
+
+
+<!-- Other Services Section -->
+<section class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Other Services / अन्य सेवाएं</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+  
+      <!-- Mobile Sales -->
+      <div class="p-6 bg-white rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1">
+        <h3 class="text-xl font-semibold text-indigo-600 mb-4">Mobile Sales / मोबाइल बिक्री</h3>
+        <p class="text-gray-600">
+          High-quality mobiles, laptops, and accessories tailored for performance.<br>
+          उच्च गुणवत्ता वाले मोबाइल, लैपटॉप और एक्सेसरीज, बेहतरीन प्रदर्शन के लिए।
+        </p>
+      </div>
+  
+      <!-- Mobile Repairing & Sealing -->
+      <div class="p-6 bg-white rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1">
+        <h3 class="text-xl font-semibold text-indigo-600 mb-4">Repairs & Mobile Sealing / मरम्मत और मोबाइल सीलिंग</h3>
+        <p class="text-gray-600">
+          Fast and reliable repair services for all your devices including mobile sealing.<br>
+          तेज़ और भरोसेमंद रिपेयर सेवाएं, जिसमें मोबाइल रिपेयरिंग और सीलिंग शामिल है।
+        </p>
+      </div>
+  
+      <!-- IT Support -->
+      <div class="p-6 bg-white rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1">
+        <h3 class="text-xl font-semibold text-indigo-600 mb-4">IT Support / आईटी सपोर्ट</h3>
+        <p class="text-gray-600">
+          Professional IT support and consultancy for businesses and individuals.<br>
+          व्यवसायों और व्यक्तियों के लिए पेशेवर आईटी समर्थन और परामर्श।
+        </p>
+      </div>
+  
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-8 mt-16">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+      <p class="text-center md:text-left">© 2025 Azam Computer. All rights reserved.</p>
+      <div class="flex space-x-6 mt-4 md:mt-0">
+        <a href="#" class="hover:text-white transition">Facebook</a>
+        <a href="#" class="hover:text-white transition">Twitter</a>
+        <a href="#" class="hover:text-white transition">LinkedIn</a>
+        <a href="#" class="hover:text-white transition">Instagram</a>
+      </div>
+    </div>
+  </footer>
+  
+
+    <script>
+        // Toggle mobile menu
+        const menuBtn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    </script>
+
+</body>
+
+</html>
